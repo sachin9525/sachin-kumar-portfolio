@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-one-livid-ku4vss5tpc.vercel.app/sitemap.xml

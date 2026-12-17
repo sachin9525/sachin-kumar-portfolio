@@ -1,9 +1,0 @@
-{
-  "name": "sachin-kumar-portfolio",
-  "private": true,
-  "version": "1.0.0",
-  "scripts": {
-    "dev": "npx serve .",
-    "build": "node scripts/build.mjs"
-  }
-}
