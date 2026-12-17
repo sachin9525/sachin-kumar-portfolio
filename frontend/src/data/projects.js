@@ -92,4 +92,25 @@ export const projects = [
     mockupVariant: 'store',
     mockupUrl: 'sachin9525.github.io/Project_01',
   },
+    {
+    id: 'real-estate',
+    number: '05',
+    title: 'Real Estate Platform', // Apne project ka exact title likhein
+    category: 'Full-stack',        // Options: 'Full-stack' | 'Backend' | 'Frontend'
+    type: 'Property Listing & Discovery App',
+    summary:
+      'Built a real estate platform enabling users to browse, filter, and inquire about properties with a responsive modern UI.',
+    features: [
+      'Property search & dynamic filtering by location, price, and category',
+      'Detailed property view with gallery, amenities, and owner/agent contact',
+      'Responsive mobile-first layout with clean state management',
+      'Production deployment on Vercel',
+    ],
+    stack: ['React', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB'], // Apna actual stack daalein
+    liveUrl: 'https://real-estate-frontend-psi-six.vercel.app/',
+    codeUrl: null, // GitHub repo URL ho toh string mein daal dein, warna null rakhein
+    screenshot: '/projects/real-estate.webp', // Step 2 dekhein (ya null rakhein)
+    mockupVariant: 'store', // Fallback mockup agar screenshot null ho
+    mockupUrl: 'real-estate-frontend-psi-six.vercel.app',
+  },
 ];
